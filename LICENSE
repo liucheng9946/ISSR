@@ -1,0 +1,33 @@
+ISSR licensing notice
+
+Copyright (c) 2026 ISSR Research Team
+
+Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)
+Full terms in LICENSES/CC-BY-NC-4.0.txt
+https://creativecommons.org/licenses/by-nc/4.0/
+
+This license applies to the ISSR dataset, catalog, metadata and documentation
+provided by the ISSR Research Team, including the complete v1.0 distribution
+identified below. It covers computed and prototype responses, engineering
+evaluation records and incremental expansion data.
+
+ISSR_v1.0_full.zip
+SHA-256 55f5617d7c0685b030d4ca37bb0c0056fae12d7683ea0f864e7b43bd7d7befb3
+https://github.com/liucheng9946/ISSR/releases/tag/v1.0
+
+This notice accompanies the unchanged archive and excludes the superseded
+partial IISR-Bench distribution. Credit the ISSR Research Team for ISSR
+and retain any separately identified contributor credits.
+
+When sharing licensed material, credit the identified creators, retain
+applicable notices, link to the source and license, and indicate changes.
+Commercial use of licensed material requires separate authorization from
+the relevant rights holders. This notice covers only rights the licensors
+can grant. Public domain material and statutory exceptions remain unaffected.
+
+Software exception
+
+The Python programs tools/read_issr.py and tools/verify_issr.py in the
+identified archive are licensed under the MIT License (LICENSES/MIT.txt).
+The MIT License does not grant rights in the data processed by the tools.
+Third-party dependencies retain their respective licenses.
